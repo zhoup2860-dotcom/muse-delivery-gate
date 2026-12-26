@@ -1,0 +1,14 @@
+{
+  "task_id": "demo",
+  "verdict": "pass",
+  "items": [
+    {
+      "item": "demo item",
+      "verdict": "pass",
+      "evidence": "sha256 bound in CI"
+    }
+  ],
+  "deliverable_sha256": {
+    "tasks/demo/deliverable.txt": "1a005b42e410e32032ca4fc1fee92e2e572d3143c5acbb65b8347357504b847b"
+  }
+}
