@@ -1,0 +1,17 @@
+name: delivery-gate
+on: [push, pull_request]
+jobs:
+  gate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: gate self-test
+        run: python3 delivery_gate.py --self-test
+      - name: check every task manifest
+        run: |
+          fail=0
+          for m in tasks/*/manifest.json; do
+            echo "== $m"
+            python3 delivery_gate.py "$m" || fail=1
+          done
+          exit $fail
