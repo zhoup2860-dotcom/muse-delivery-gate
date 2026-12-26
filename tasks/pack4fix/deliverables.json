@@ -1,0 +1,10 @@
+{
+  "task_id": "pack4fix",
+  "deliverables": [
+    {
+      "name": "pokemon-battle-pack4fix.gba",
+      "sha256": "0ddce4d59973d644143b5d63d3bb845e5888de402e564dbb320e8cbc07e7fbcf",
+      "note": "ROM binary not in this repo; hash anchor only"
+    }
+  ]
+}
