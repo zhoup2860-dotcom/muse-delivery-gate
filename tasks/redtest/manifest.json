@@ -1,1 +1,1 @@
-{"task_id":"redtest","deliverables":["tasks/redtest/deliverable.txt"],"review_file":"tasks/redtest/review.json"}
+{"task_id":"redtest","deliverables":["tasks/redtest/deliverable.txt"],"review_file":"tasks/redtest/review.json","ledger_receipt_file":"tasks/redtest/receipt.json"}
