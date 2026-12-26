@@ -1,0 +1,4 @@
+# Changing the gate itself requires the owner's approval.
+delivery_gate.py @zhoup2860-dotcom
+.github/workflows/ @zhoup2860-dotcom
+CODEOWNERS @zhoup2860-dotcom
