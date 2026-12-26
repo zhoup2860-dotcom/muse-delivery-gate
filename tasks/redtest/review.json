@@ -1,0 +1,1 @@
+{"task_id":"redtest","verdict":"pass","items":[{"item":"red test","verdict":"pass","evidence":"hash bound"}],"deliverable_sha256":{"tasks/redtest/deliverable.txt":"811eeb38018a9753d1f7e7be233da4574519b5a5dc3d4f6d41c4331448e80771"}}
