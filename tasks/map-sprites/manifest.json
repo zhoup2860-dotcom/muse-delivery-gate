@@ -1,0 +1,8 @@
+{
+  "task_id": "map-sprites",
+  "deliverables": [
+    "tasks/map-sprites/deliverables.json"
+  ],
+  "review_file": "tasks/map-sprites/review.json",
+  "ledger_receipt_file": "tasks/map-sprites/receipt.json"
+}
