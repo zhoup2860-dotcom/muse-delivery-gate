@@ -1,0 +1,57 @@
+{
+  "task_id": "chinese-full",
+  "verdict": "pass",
+  "items": [
+    {
+      "item": "rom-commit-scan",
+      "verdict": "pass",
+      "evidence": "redacted; full evidence held locally, hash-bound"
+    },
+    {
+      "item": "battle-info-frontier-branch",
+      "verdict": "pass",
+      "evidence": "redacted; full evidence held locally, hash-bound"
+    },
+    {
+      "item": "static-buffer-aliasing-multi",
+      "verdict": "pass",
+      "evidence": "redacted; full evidence held locally, hash-bound"
+    },
+    {
+      "item": "screenshots-normal-and-brain-info",
+      "verdict": "pass",
+      "evidence": "redacted; full evidence held locally, hash-bound"
+    },
+    {
+      "item": "same-class-residual-sweep",
+      "verdict": "pass",
+      "evidence": "redacted; full evidence held locally, hash-bound"
+    },
+    {
+      "item": "scope-and-disclosure",
+      "verdict": "pass",
+      "evidence": "redacted; full evidence held locally, hash-bound"
+    },
+    {
+      "item": "doubles-multi-opponentB-ingame",
+      "verdict": "unverified",
+      "evidence": "redacted; full evidence held locally, hash-bound"
+    },
+    {
+      "item": "other-six-brains-info-screen",
+      "verdict": "unverified",
+      "evidence": "redacted; full evidence held locally, hash-bound"
+    },
+    {
+      "item": "desc-and-graphic-inventory-carryover",
+      "verdict": "unverified",
+      "evidence": "redacted; full evidence held locally, hash-bound"
+    }
+  ],
+  "deliverable_sha256": {
+    "tasks/chinese-full/deliverables.json": "f743e54edc1ad2cbb00c66ac3b58e7869b1c4421bfe3c8f05628f96e0e443c7b"
+  },
+  "rom_sha256": "223699397d89f122536658806fa0339b6bc7aef2543c31a13a27aac08be8f3f3",
+  "commit": "e810d2c52e6521ca2a79965643eda863e429a015",
+  "source_verdict_sha256": "d01d875eb72b4812681dcf68238e9bf33e1271189ffbb9686b966b06c3152e24"
+}
