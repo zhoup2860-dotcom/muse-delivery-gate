@@ -44,6 +44,8 @@
   }
  ],
  "deliverable_sha256": {
-  "workspace/pokemon-battle/pokemon-battle-empty-party.gba": "b0c5984ebe9bd2e2edcd1ddbd28e5edd5e91b722ff7f10fe3d341213514fbc2c"
- }
+  "tasks/empty-party/deliverables.json": "f2158b52c4676ca8cd76d233fc5d93dc8e85f727c5f58bdfc2013820f23b6c17"
+ },
+ "rom_sha256": "b0c5984ebe9bd2e2edcd1ddbd28e5edd5e91b722ff7f10fe3d341213514fbc2c",
+ "source_verdict_sha256": "eff6ef6c6e4a1840fb3e0e96376760f16eb75c5310b2ab652fbaba0723f259d5"
 }
