@@ -1,0 +1,65 @@
+{
+  "task_id": "balance3",
+  "verdict": "pass",
+  "items": [
+    {
+      "item": "1 名单40-60只三类构成,热门不削不动",
+      "verdict": "pass",
+      "evidence": "redacted; full evidence held locally, hash-bound"
+    },
+    {
+      "item": "2 改动表逐只niche/种族特性技能池前后/理由,增幅克制中下档",
+      "verdict": "pass",
+      "evidence": "redacted; full evidence held locally, hash-bound"
+    },
+    {
+      "item": "3 新增Mega>=1(超级巴大蝶)物种/石/form_change/商店/复用披露/真进化截图",
+      "verdict": "pass",
+      "evidence": "redacted; full evidence held locally, hash-bound"
+    },
+    {
+      "item": "4 分类对战分类杯(家门/弱Mega两杯)敌方分类玩家不受限中文菜单截图+内存断言",
+      "verdict": "pass",
+      "evidence": "redacted; full evidence held locally, hash-bound"
+    },
+    {
+      "item": "5a 静态审计入git tools:表码一致/特性合法/增幅上限/热门未改",
+      "verdict": "pass",
+      "evidence": "redacted; full evidence held locally, hash-bound"
+    },
+    {
+      "item": "5b AI模拟胜率按用户批准总体口径35-55%,分队失衡披露",
+      "verdict": "pass",
+      "evidence": "redacted; full evidence held locally, hash-bound"
+    },
+    {
+      "item": "6 编译ROM占用/sha256/mGBA自验证截图/git分支balance",
+      "verdict": "pass",
+      "evidence": "redacted; full evidence held locally, hash-bound"
+    },
+    {
+      "item": "7 诚实披露未验证单列不冒充;逐项效果核对后置",
+      "verdict": "pass",
+      "evidence": "redacted; full evidence held locally, hash-bound"
+    },
+    {
+      "item": "新特性/新道具/新技能逐项效果实测(用户批准后置单独一包)",
+      "verdict": "unverified",
+      "evidence": "redacted; full evidence held locally, hash-bound"
+    },
+    {
+      "item": "Mega进化后该场战斗获胜结算(selftest win循环超时,10/11;进化本身已验证species=1573)",
+      "verdict": "unverified",
+      "evidence": "redacted; full evidence held locally, hash-bound"
+    },
+    {
+      "item": "分队胜率达标(家门20.3%/混合31.0%低于35%、悖论88.0%高于55%;按用户批准总体口径不阻塞本包,留第二批先修模拟器再验收)",
+      "verdict": "unverified",
+      "evidence": "redacted; full evidence held locally, hash-bound"
+    }
+  ],
+  "deliverable_sha256": {
+    "tasks/balance3/deliverables.json": "a78a5b9787e1d8bd2cab348a291f9648c9420052eb781036cb6b8f27abbd5ef8"
+  },
+  "rom_sha256": "c91c3e1ede50f0d2f37ce580d7bab83e5fe1374749592bd899ec69db3bd70146"
+}

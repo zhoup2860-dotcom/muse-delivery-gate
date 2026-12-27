@@ -1,0 +1,10 @@
+{
+  "task_id": "balance3",
+  "deliverables": [
+    {
+      "name": "pokemon-battle-balance.gba",
+      "sha256": "c91c3e1ede50f0d2f37ce580d7bab83e5fe1374749592bd899ec69db3bd70146",
+      "note": "ROM binary not in this repo; hash anchor only"
+    }
+  ]
+}
