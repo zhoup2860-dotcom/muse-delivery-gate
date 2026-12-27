@@ -1,0 +1,55 @@
+{
+  "task_id": "balance-batch3",
+  "verdict": "conditional_pass",
+  "items": [
+    {
+      "item": "1. 48只逐只种族值=梯队表改后值，梯队上限不破（C≤450 B-≤465 B≤485 A≤515，原总和>上限者只重分配）；审计脚本逐只核对 PASS",
+      "verdict": "pass",
+      "evidence": "redacted; full evidence held locally, hash-bound"
+    },
+    {
+      "item": "2. 特性=梯队表改后三槽；新特性配进模板队/对手池配置或明确审计，非法特性0（配置所用特性须在物种三槽内）",
+      "verdict": "pass",
+      "evidence": "redacted; full evidence held locally, hash-bound"
+    },
+    {
+      "item": "3. 新增技能进git源special_movesets.json并重生成teachables，重生成后审计仍PASS（不只改生成文件）",
+      "verdict": "pass",
+      "evidence": "redacted; full evidence held locally, hash-bound"
+    },
+    {
+      "item": "4. 热门不动：铁毒蛾及balance2 UNTOUCHED清单数值不变，审计核对",
+      "verdict": "pass",
+      "evidence": "redacted; full evidence held locally, hash-bound"
+    },
+    {
+      "item": "5. 模拟固定种子一轮：梯队序C<B<A、各队胜率≤55%（防过强上限，不作下限）；饱和对阵如实披露",
+      "verdict": "pass",
+      "evidence": "redacted; full evidence held locally, hash-bound"
+    },
+    {
+      "item": "6. 自验证实机：至少1只本批新特性/新技能真触发或真进战斗截图核，含负路径；poke须披露",
+      "verdict": "pass",
+      "evidence": "redacted; full evidence held locally, hash-bound"
+    },
+    {
+      "item": "7. 编译ROM成功，记录占用%与sha256，git分支balance3提交",
+      "verdict": "pass",
+      "evidence": "redacted; full evidence held locally, hash-bound"
+    },
+    {
+      "item": "8. 改动表BALANCE3_CHANGES.md逐只记录（中文特性技能），模拟报告落盘",
+      "verdict": "pass",
+      "evidence": "redacted; full evidence held locally, hash-bound"
+    },
+    {
+      "item": "9. 交付门：纠察判定+台账回执+delivery_gate.py RELEASE+GitHub CI绿附链接，未验证项单列",
+      "verdict": "unverified",
+      "evidence": "redacted; full evidence held locally, hash-bound"
+    }
+  ],
+  "deliverable_sha256": {
+    "tasks/balance-batch3/deliverables.json": "78abc21e097486c2342282f40f37238704027b5b4c3208391a424d42ef853e35"
+  },
+  "rom_sha256": "a916bcf0af93394a377565226cb28c15240fcf0a483b202f8fb1af394056db2c"
+}
