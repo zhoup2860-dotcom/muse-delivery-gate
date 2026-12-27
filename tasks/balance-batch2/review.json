@@ -1,0 +1,40 @@
+{
+  "task_id": "balance-batch2",
+  "verdict": "conditional_pass",
+  "items": [
+    {
+      "item": "1. 13只种族值/特性/技能与梯队表一致，梯队上限不破，热门与铁毒蛾不动",
+      "verdict": "pass",
+      "evidence": "redacted; full evidence held locally, hash-bound"
+    },
+    {
+      "item": "2. 超级音箱蟀虫/格斗87/135/75/45/75/108=525技术高手，音速拳/虫咬/岩石封锁，Mega石服务街3000，原创立绘正/背/图标+双调色板不复用原图，战斗真Mega截图+内存断言",
+      "verdict": "pass",
+      "evidence": "redacted; full evidence held locally, hash-bound"
+    },
+    {
+      "item": "3. 新特性配进配置（有色眼镜爬地翅、电气制造者铁荆棘+电场队友、过滤铁磐岩、无防守阿利多斯等），审计非法特性0，技能入git源special_movesets.json重生成不丢",
+      "verdict": "pass",
+      "evidence": "redacted; full evidence held locally, hash-bound"
+    },
+    {
+      "item": "4. 模拟器分队口径：修夸克充能电场等，固定种子C/B/A分队胜率，梯队序C<B<A、各队<=55%，局限与饱和如实写",
+      "verdict": "pass",
+      "evidence": "redacted; full evidence held locally, hash-bound"
+    },
+    {
+      "item": "5. 编译ROM占用%/sha256，mGBA自验证（Mega进化、加强宠战斗/菜单负路径至少一），git提交分支balance2",
+      "verdict": "pass",
+      "evidence": "redacted; full evidence held locally, hash-bound"
+    },
+    {
+      "item": "6. 交付门：纠察判定+台账回执+delivery_gate.py RELEASE+GitHub CI绿附链接，未验证项单列",
+      "verdict": "unverified",
+      "evidence": "redacted; full evidence held locally, hash-bound"
+    }
+  ],
+  "deliverable_sha256": {
+    "tasks/balance-batch2/deliverables.json": "205d1e4cf98321a56238b8a18d2f056086678c1e5f8d6403812b1e973ac9c2e8"
+  },
+  "rom_sha256": "df05ba27f5fc69517ba96767d03b46d50a3a584cd1cc33841bc1dc725dfb9ba9"
+}
