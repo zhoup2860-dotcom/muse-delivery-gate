@@ -1,0 +1,10 @@
+{
+  "task_id": "portraits",
+  "deliverables": [
+    {
+      "name": "pokemon-battle-portraits.gba",
+      "sha256": "3b226becc0d36926f136405281bd49e333327a580a572239ada89561efbb3191",
+      "note": "ROM binary not in this repo; hash anchor only"
+    }
+  ]
+}
