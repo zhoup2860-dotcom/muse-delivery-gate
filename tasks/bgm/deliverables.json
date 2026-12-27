@@ -1,0 +1,10 @@
+{
+  "task_id": "bgm",
+  "deliverables": [
+    {
+      "name": "pokemon-battle-bgm.gba",
+      "sha256": "e84e0e51595d93d0faa01adc26f7f5394649a993a21155312d63331203f9ebfe",
+      "note": "ROM binary not in this repo; hash anchor only"
+    }
+  ]
+}

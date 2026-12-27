@@ -1,0 +1,8 @@
+{
+  "task_id": "bgm",
+  "deliverables": [
+    "tasks/bgm/deliverables.json"
+  ],
+  "review_file": "tasks/bgm/review.json",
+  "ledger_receipt_file": "tasks/bgm/receipt.json"
+}

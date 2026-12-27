@@ -1,0 +1,41 @@
+{
+  "task_id": "bgm",
+  "verdict": "pass",
+  "items": [
+    {
+      "item": "1. 12首逐人原创(或CC0许可齐全),无原作曲借用;每首≥45s循环、6-10发声轨、四层以上织体、12首互不相同,附逐首参数表",
+      "verdict": "pass",
+      "evidence": "redacted; full evidence held locally, hash-bound"
+    },
+    {
+      "item": "2. midi.cfg/音色组接入正确,mid2agb无警告级错误,.s含GOTO回跳NumTrks≤10;曲号559-570与曲表不变(diff证明songs.h/song_table.inc/team_menu.c未动)",
+      "verdict": "pass",
+      "evidence": "redacted; full evidence held locally, hash-bound"
+    },
+    {
+      "item": "3. 编译ROM成功报占用sha256;git提交写清改动/验证/署名/未验证;CREDITS署名",
+      "verdict": "pass",
+      "evidence": "redacted; full evidence held locally, hash-bound"
+    },
+    {
+      "item": "4. 实机进名人战触发新曲:内存曲号断言≥2位不同名人曲号不同+战斗截图;旧存档Continue完好;poke披露",
+      "verdict": "pass",
+      "evidence": "redacted; full evidence held locally, hash-bound"
+    },
+    {
+      "item": "5. 试听片段导出落盘供用户试听;听感无法实机验证如实披露,不宣称已验证听感",
+      "verdict": "pass",
+      "evidence": "redacted; full evidence held locally, hash-bound"
+    },
+    {
+      "item": "6. 纠察判定→台账回执→delivery_gate RELEASE→GitHub CI绿附链接才算交付",
+      "verdict": "unverified",
+      "evidence": "redacted; full evidence held locally, hash-bound"
+    }
+  ],
+  "deliverable_sha256": {
+    "tasks/bgm/deliverables.json": "0bb4801dc3a6b2922b8fc969e7cda65a3f45252b8cc41901e75cc0846bc9ff00"
+  },
+  "rom_sha256": "e84e0e51595d93d0faa01adc26f7f5394649a993a21155312d63331203f9ebfe",
+  "source_verdict_sha256": "830c95dfc1d05b826879fd416679d0385f488facd6395bbf3238ded192034655"
+}
