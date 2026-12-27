@@ -1,0 +1,10 @@
+{
+ "task_id": "empty-party",
+ "deliverables": [
+  {
+   "name": "pokemon-battle-empty-party.gba",
+   "sha256": "b0c5984ebe9bd2e2edcd1ddbd28e5edd5e91b722ff7f10fe3d341213514fbc2c",
+   "note": "ROM binary not in this repo; hash anchor only"
+  }
+ ]
+}

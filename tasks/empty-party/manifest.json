@@ -1,0 +1,8 @@
+{
+ "task_id": "empty-party",
+ "deliverables": [
+  "tasks/empty-party/deliverables.json"
+ ],
+ "review_file": "tasks/empty-party/review.json",
+ "ledger_receipt_file": "tasks/empty-party/receipt.json"
+}

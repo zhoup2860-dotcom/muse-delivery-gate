@@ -1,0 +1,49 @@
+{
+ "task_id": "empty-party",
+ "verdict": "pass",
+ "items": [
+  {
+   "item": "1. 空队选挑战塔被拒+中文提示,菜单可退出不卡死",
+   "verdict": "pass",
+   "evidence": "redacted; full evidence held locally, hash-bound"
+  },
+  {
+   "item": "2. 全员濒死/仅蛋存活同被拒",
+   "verdict": "pass",
+   "evidence": "redacted; full evidence held locally, hash-bound"
+  },
+  {
+   "item": "3. 状态不污染",
+   "verdict": "pass",
+   "evidence": "redacted; full evidence held locally, hash-bound"
+  },
+  {
+   "item": "4. 正常队伍照常开打,部分濒死不误拒新局回满保留",
+   "verdict": "pass",
+   "evidence": "redacted; full evidence held locally, hash-bound"
+  },
+  {
+   "item": "5. 负路径自验证复跑UI-06",
+   "verdict": "pass",
+   "evidence": "redacted; full evidence held locally, hash-bound"
+  },
+  {
+   "item": "6. 旧存档Continue完好",
+   "verdict": "pass",
+   "evidence": "redacted; full evidence held locally, hash-bound"
+  },
+  {
+   "item": "7. poke披露/ROM sha占用/git提交/只改隔离副本",
+   "verdict": "pass",
+   "evidence": "redacted; full evidence held locally, hash-bound"
+  },
+  {
+   "item": "8. 纠察判定→台账回执→delivery_gate RELEASE→GitHub CI绿附链接",
+   "verdict": "unverified",
+   "evidence": "redacted; full evidence held locally, hash-bound"
+  }
+ ],
+ "deliverable_sha256": {
+  "workspace/pokemon-battle/pokemon-battle-empty-party.gba": "b0c5984ebe9bd2e2edcd1ddbd28e5edd5e91b722ff7f10fe3d341213514fbc2c"
+ }
+}
