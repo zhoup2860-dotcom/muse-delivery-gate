@@ -1,0 +1,41 @@
+{
+  "task_id": "doubles",
+  "verdict": "conditional_pass",
+  "items": [
+    {
+      "item": "1. 挑战塔双打报名开打完整回合：菜单模式切双打（VAR_BATTLE_FORMAT 0->1显示双打），挑战塔新开一轮state0->1 floor=1直接开打；硬证据gBattlersCount==4、DOUBLE位、双方各两只species非0；完整一回合gBattleTurnCounter>=1不卡死；打赢第1层floor1->2 state=2奖励待选分数增加，选全队回满state=1满血回大厅",
+      "verdict": "pass",
+      "evidence": "redacted; full evidence held locally, hash-bound"
+    },
+    {
+      "item": "2. 道馆/每日/名人双打各至少一：道馆小刚双打胜bit0置位全队恢复；每日劲敌双打胜首胜BP+20可花+金钱10000+领奖日记录；名人竹兰双打胜bit0置位全队恢复",
+      "verdict": "pass",
+      "evidence": "redacted; full evidence held locally, hash-bound"
+    },
+    {
+      "item": "3. 双打战败结算：挑战塔双打战败state->0 floor->0结算弹窗（挑战结束+分数/最佳）全队恢复BP/金钱不变，关弹窗回大厅可开菜单不卡死",
+      "verdict": "pass",
+      "evidence": "redacted; full evidence held locally, hash-bound"
+    },
+    {
+      "item": "4. 单双切换不串：切回单打（1->0显示单打）道馆小霞2 battler无DOUBLE位胜bit1；再切双打（0->1）每日复打4 battler+DOUBLE位且不重复给奖；全程VAR_BATTLE_FORMAT只随菜单切换、结算不改",
+      "verdict": "pass",
+      "evidence": "redacted; full evidence held locally, hash-bound"
+    },
+    {
+      "item": "5. 挑战塔里程碑BP bug：代码核查cardBattlePoints vs battlePoints对照原版AwardBattlePoints与每日劲敌；修复前基线ROM实机探针打赢第5层记录前后值证实/证伪；若确认修复两者都加（可花封顶9999卡面封顶0xFFFF）重编实机双打打赢第5层可花+5卡面+5金钱+5000 floor5->6弹窗显示里程碑BP+5；允许披露poke VAR_CLIMB_FLOOR=5结果变量不poke",
+      "verdict": "pass",
+      "evidence": "redacted; full evidence held locally, hash-bound"
+    },
+    {
+      "item": "6. 负路径/披露：辅助poke脚本头与提交信息披露、结果变量不poke；ROM占用sha256、提交写清改动验证；未验证项如实列（分类杯/逆宫殿+双打/道馆NPC双打/其余11名人双打/联机双打不在本包，不宣称正式交付）+交付门",
+      "verdict": "unverified",
+      "evidence": "redacted; full evidence held locally, hash-bound"
+    }
+  ],
+  "deliverable_sha256": {
+    "tasks/doubles/deliverables.json": "db409299846d1874331ad86765523928eedcea8f1618b7c02da4d6d05883bff9"
+  },
+  "rom_sha256": "e03225dcd2c0ab33ae3754118c0bd2bbd099435fe2f307fb5e88a5fb7e971679",
+  "source_verdict_sha256": "d2216eb575647453f5e7c3d1cb91906f2df79505e0a9c9be0709a087d792dfd2"
+}
