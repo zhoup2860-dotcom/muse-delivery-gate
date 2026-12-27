@@ -1,0 +1,8 @@
+{
+  "task_id": "effects-check",
+  "deliverables": [
+    "tasks/effects-check/deliverables.json"
+  ],
+  "review_file": "tasks/effects-check/review.json",
+  "ledger_receipt_file": "tasks/effects-check/receipt.json"
+}
