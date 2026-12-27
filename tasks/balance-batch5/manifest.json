@@ -1,0 +1,8 @@
+{
+  "task_id": "balance-batch5",
+  "deliverables": [
+    "tasks/balance-batch5/deliverables.json"
+  ],
+  "review_file": "tasks/balance-batch5/review.json",
+  "ledger_receipt_file": "tasks/balance-batch5/receipt.json"
+}

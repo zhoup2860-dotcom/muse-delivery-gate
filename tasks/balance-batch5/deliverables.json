@@ -1,0 +1,10 @@
+{
+  "task_id": "balance-batch5",
+  "deliverables": [
+    {
+      "name": "pokemon-battle-balance5.gba",
+      "sha256": "a72b206acb4ece1a4881ab5023f27ae49aa02760179fdfe1f7ee22004ea00161",
+      "note": "ROM binary not in this repo; hash anchor only"
+    }
+  ]
+}
