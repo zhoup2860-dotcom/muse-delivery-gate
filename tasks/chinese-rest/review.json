@@ -1,0 +1,46 @@
+{
+  "task_id": "chinese-rest",
+  "verdict": "pass",
+  "items": [
+    {
+      "item": "1. debug三菜单746条真译(debug/battle_debug/visualizer)，窗口宽度抽查截图，溢出缩短",
+      "verdict": "pass",
+      "evidence": "redacted; full evidence held locally, hash-bound"
+    },
+    {
+      "item": "2. trainer_tower_sets 420:昵称映射speciesName中文报覆盖率,训练家名中文,未覆盖逐条列;地图未删如实披露",
+      "verdict": "pass",
+      "evidence": "redacted; full evidence held locally, hash-bound"
+    },
+    {
+      "item": "3. 预设名40中文;交换昵称30中文;其余可达可译真译",
+      "verdict": "pass",
+      "evidence": "redacted; full evidence held locally, hash-bound"
+    },
+    {
+      "item": "4. credits.h职务标题真译人名保留;credits_frlg标注不编译",
+      "verdict": "pass",
+      "evidence": "redacted; full evidence held locally, hash-bound"
+    },
+    {
+      "item": "5. 豁免只剩键盘/缩略/专名/SampleCode/未用日文TV,逐条清单落盘更新",
+      "verdict": "pass",
+      "evidence": "redacted; full evidence held locally, hash-bound"
+    },
+    {
+      "item": "6. 扫描总数前后对比同框报,禁止只报可达=0;1389->147数字真伪",
+      "verdict": "pass",
+      "evidence": "redacted; full evidence held locally, hash-bound"
+    },
+    {
+      "item": "验证:编译ROM报占用sha256;截图debug/战斗debug/visualizer/预设名/旧存档Continue;负路径退出不卡;字库追加索引不变;纠察+台账+CI才交付不发链接",
+      "verdict": "pass",
+      "evidence": "redacted; full evidence held locally, hash-bound"
+    }
+  ],
+  "deliverable_sha256": {
+    "tasks/chinese-rest/deliverables.json": "877a93bffb1f15630edddaa34540dba579671f811728ab5c6dc3438d1e19ddf8"
+  },
+  "rom_sha256": "7b1499461cef2d1a2be0453a4683b511c75df3e786a41c33c2802fce39cbd48a",
+  "source_verdict_sha256": "16b51322decb64b373a654d12457d9b26fa443d35be21cdc3a86043f27402f6a"
+}

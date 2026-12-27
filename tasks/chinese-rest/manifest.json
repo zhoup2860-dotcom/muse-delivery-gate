@@ -1,0 +1,8 @@
+{
+  "task_id": "chinese-rest",
+  "deliverables": [
+    "tasks/chinese-rest/deliverables.json"
+  ],
+  "review_file": "tasks/chinese-rest/review.json",
+  "ledger_receipt_file": "tasks/chinese-rest/receipt.json"
+}
