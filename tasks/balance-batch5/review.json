@@ -1,0 +1,55 @@
+{
+  "task_id": "balance-batch5",
+  "verdict": "conditional_pass",
+  "items": [
+    {
+      "item": "1. 38只逐只种族值=梯队表改后值，梯队上限不破（C≤450 B-≤465 B≤485 A≤515、悖论/异兽净增≤0，原总和>上限者只重分配）；审计脚本逐只核对 PASS。表与代码改前值不一致须如实记录",
+      "verdict": "pass",
+      "evidence": "redacted; full evidence held locally, hash-bound"
+    },
+    {
+      "item": "2. 特性=梯队表改后三槽；新特性配进分类杯配置或明确审计，非法特性0（配置所用特性须在物种三槽内）",
+      "verdict": "pass",
+      "evidence": "redacted; full evidence held locally, hash-bound"
+    },
+    {
+      "item": "3. 新增技能进git源special_movesets.json并重生成teachables，重生成后审计仍PASS（不只改生成文件）",
+      "verdict": "pass",
+      "evidence": "redacted; full evidence held locally, hash-bound"
+    },
+    {
+      "item": "4. 热门不动：铁毒蛾及既有UNTOUCHED清单数值不变，审计核对；全图鉴比对变更物种恰为本批38只（形态共用者披露）",
+      "verdict": "pass",
+      "evidence": "redacted; full evidence held locally, hash-bound"
+    },
+    {
+      "item": "5. 模拟固定种子一轮：梯队序C<B<A、各队胜率≤55%（防过强上限，不作下限）；饱和对阵与未建模特性如实披露",
+      "verdict": "pass",
+      "evidence": "redacted; full evidence held locally, hash-bound"
+    },
+    {
+      "item": "6. 自验证实机：至少1只本批新特性/新技能真触发或真进战斗截图核，含负路径（如错误队伍代码被拒）；poke须披露",
+      "verdict": "pass",
+      "evidence": "redacted; full evidence held locally, hash-bound"
+    },
+    {
+      "item": "7. 编译ROM成功，记录占用%与sha256，git分支balance5提交",
+      "verdict": "pass",
+      "evidence": "redacted; full evidence held locally, hash-bound"
+    },
+    {
+      "item": "8. 改动表BALANCE5_CHANGES.md逐只记录（中文特性技能），模拟报告落盘",
+      "verdict": "pass",
+      "evidence": "redacted; full evidence held locally, hash-bound"
+    },
+    {
+      "item": "9. 交付门：独立纠察判定文件+第三方台账回执+delivery_gate.py RELEASE+GitHub CI外置门绿附链接；ROM不入仓、不主动发下载链接。未验证项如实标注",
+      "verdict": "unverified",
+      "evidence": "redacted; full evidence held locally, hash-bound"
+    }
+  ],
+  "deliverable_sha256": {
+    "tasks/balance-batch5/deliverables.json": "cf05e9c58872f4cc0134e1bb21e5a48132e88e42b8df9a638069e6339f1224e2"
+  },
+  "rom_sha256": "a72b206acb4ece1a4881ab5023f27ae49aa02760179fdfe1f7ee22004ea00161"
+}
