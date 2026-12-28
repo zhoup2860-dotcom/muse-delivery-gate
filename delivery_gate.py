@@ -11,7 +11,14 @@ binds the deliverable(s) to two machine-checkable proofs:
      BEFORE delivery {task_id, ledger_entry_hash, registered_at}
      (receipt proves registration only; ledger content is never read here)
 
-Manifest: {task_id, deliverables: [path...], review_file, ledger_receipt_file}
+Manifest: {task_id, frozen_version, required_items: [item_id...],
+           deliverables: [path...], review_file, ledger_receipt_file}
+Review and receipt must both carry the same frozen_version and the
+manifest_sha256 (digest of the {path: sha256} map, sorted compact JSON).
+Review items must exactly cover required_items: no missing, duplicate,
+or extra items; a required item judged unverified blocks release
+(charter 完成证明门; fixed 2026-12-28 after independent review found
+the gate released unverified/missing/duplicate items and stale receipts).
 Paths may be absolute, ~-prefixed, or relative to home.
 
 Exit 0 = release; 2 = blocked (reasons printed); 1 = usage/IO error.
@@ -35,6 +42,10 @@ def resolve(p):
 def sha(p):
     return hashlib.sha256(Path(p).read_bytes()).hexdigest()
 
+def manifest_digest(actual):
+    blob = json.dumps(actual, sort_keys=True, separators=(",", ":")).encode()
+    return hashlib.sha256(blob).hexdigest()
+
 def load_json(p, label, problems):
     try:
         return json.loads(Path(p).read_text())
@@ -50,6 +61,14 @@ def check(manifest_path):
     task_id = str(man.get("task_id", "")).strip()
     if not task_id:
         problems.append("manifest missing task_id")
+    frozen_version = man.get("frozen_version")
+    if frozen_version is None or str(frozen_version).strip() == "":
+        problems.append("manifest missing frozen_version (冻结清单版本缺失)")
+    required_items = [str(i) for i in (man.get("required_items") or [])]
+    if not required_items:
+        problems.append("manifest lists no required_items (冻结必验清单缺失)")
+    if len(set(required_items)) != len(required_items):
+        problems.append("manifest required_items has duplicates")
     deliverables = man.get("deliverables") or []
     if not deliverables:
         problems.append("manifest lists no deliverables")
@@ -71,21 +90,35 @@ def check(manifest_path):
             problems.append(f"review verdict file missing: {man['review_file']}")
         else:
             review = load_json(rp, "review verdict", problems)
+    digest = manifest_digest(actual) if actual else ""
     if review is not None:
         if str(review.get("task_id", "")) != task_id:
             problems.append("review task_id mismatch")
+        if str(review.get("frozen_version", "")) != str(frozen_version):
+            problems.append("review frozen_version mismatch (旧版判定?)")
+        if str(review.get("manifest_sha256", "")) != digest:
+            problems.append("review manifest_sha256 mismatch (清单摘要不符)")
         verdict = str(review.get("verdict", ""))
         if verdict not in ("pass", "conditional_pass"):
             problems.append(f"review verdict not releasable: {verdict!r}")
         items = review.get("items") or []
         if not items:
             problems.append("review has no per-item verdicts")
+        seen = [str(it.get("item", "")) for it in items]
+        if len(set(seen)) != len(seen):
+            problems.append("review items have duplicate ids")
+        for req in required_items:
+            if req not in seen:
+                problems.append(f"required item missing from review: {req}")
+        for sid in seen:
+            if sid not in required_items:
+                problems.append(f"review item not in frozen required_items: {sid}")
         for it in items:
             v = str(it.get("verdict", ""))
             if v == "fail":
                 problems.append(f"unremediated fail item: {it.get('item')}")
             elif v == "unverified":
-                notes.append(f"UNVERIFIED (must be stated in delivery message): {it.get('item')}")
+                problems.append(f"required item unverified, cannot claim complete: {it.get('item')}")
             elif v != "pass":
                 problems.append(f"unknown item verdict {v!r}: {it.get('item')}")
             if v == "pass" and not str(it.get("evidence", "")).strip():
@@ -107,6 +140,10 @@ def check(manifest_path):
             if receipt is not None:
                 if str(receipt.get("task_id", "")) != task_id:
                     problems.append("ledger receipt task_id mismatch")
+                if str(receipt.get("frozen_version", "")) != str(frozen_version):
+                    problems.append("ledger receipt frozen_version mismatch (旧版回执?)")
+                if str(receipt.get("manifest_sha256", "")) != digest:
+                    problems.append("ledger receipt manifest_sha256 mismatch (回执清单摘要不符)")
                 if not HEX64.match(str(receipt.get("ledger_entry_hash", ""))):
                     problems.append("ledger receipt entry hash malformed")
                 if not str(receipt.get("registered_at", "")).strip():
@@ -114,22 +151,30 @@ def check(manifest_path):
     return problems, notes
 
 def self_test():
+    """11 cases from the 2026-12-28 independent review: 1 release, 10 block."""
     results = []
     with tempfile.TemporaryDirectory() as td:
         td = Path(td)
         art = td / "out.gba"; art.write_bytes(b"ROMv1")
-        def fixture(name, review=True, receipt=True, tamper=False):
-            man = {"task_id": "t1", "deliverables": [str(art)]}
+        def fixture(name, items=None, review=True, receipt=True, tamper=False,
+                    receipt_version=1, receipt_digest=None, review_task="t1"):
+            digest = manifest_digest({str(art): sha(art)})
+            man = {"task_id": "t1", "frozen_version": 1,
+                   "required_items": ["A", "B"], "deliverables": [str(art)]}
             if review:
-                rv = {"task_id": "t1", "verdict": "conditional_pass",
-                      "items": [{"item": "a", "verdict": "pass", "evidence": "sha ok"},
-                                {"item": "b", "verdict": "unverified", "evidence": ""}],
+                rv = {"task_id": review_task, "frozen_version": 1,
+                      "manifest_sha256": digest, "verdict": "pass",
+                      "items": items if items is not None else [
+                          {"item": "A", "verdict": "pass", "evidence": "sha ok"},
+                          {"item": "B", "verdict": "pass", "evidence": "ran ok"}],
                       "deliverable_sha256": {str(art): sha(art)}}
                 (td / "review.json").write_text(json.dumps(rv))
                 man["review_file"] = str(td / "review.json")
             if receipt:
-                rc = {"task_id": "t1", "ledger_entry_hash": "a" * 64,
-                      "registered_at": "2026-12-27T03:00:00+08:00"}
+                rc = {"task_id": "t1", "frozen_version": receipt_version,
+                      "manifest_sha256": receipt_digest or digest,
+                      "ledger_entry_hash": "a" * 64,
+                      "registered_at": "2026-12-28T03:00:00+08:00"}
                 (td / "receipt.json").write_text(json.dumps(rc))
                 man["ledger_receipt_file"] = str(td / "receipt.json")
             mp = td / f"{name}.json"; mp.write_text(json.dumps(man))
@@ -138,15 +183,26 @@ def self_test():
             probs, notes = check(mp)
             if tamper:
                 art.write_bytes(b"ROMv1")
-            return probs, notes
-        p, n = fixture("ok")
-        results.append(("proofs complete -> release, unverified noted", not p and len(n) == 1))
-        p, _ = fixture("tamper", tamper=True)
-        results.append(("deliverable swapped after review -> blocked", bool(p)))
-        p, _ = fixture("noreview", review=False)
-        results.append(("missing review proof -> blocked", bool(p)))
-        p, _ = fixture("noreceipt", receipt=False)
-        results.append(("missing ledger receipt -> blocked", bool(p)))
+            return probs
+        P = lambda i: {"item": i, "verdict": "pass", "evidence": "ok"}
+        cases = [
+            ("complete proofs -> release", fixture("ok"), False),
+            ("missing review -> blocked", fixture("noreview", review=False), True),
+            ("missing receipt -> blocked", fixture("noreceipt", receipt=False), True),
+            ("fail item -> blocked", fixture("fail", items=[P("A"),
+                {"item": "B", "verdict": "fail", "evidence": "bad"}]), True),
+            ("deliverable swapped -> blocked", fixture("tamper", tamper=True), True),
+            ("receipt wrong task -> blocked", fixture("rtask", review_task="t2"), True),
+            ("required unverified -> blocked", fixture("unv", items=[P("A"),
+                {"item": "B", "verdict": "unverified", "evidence": ""}]), True),
+            ("required item missing -> blocked", fixture("miss", items=[P("A")]), True),
+            ("duplicate item -> blocked", fixture("dup", items=[P("A"), P("A"), P("B")]), True),
+            ("stale receipt version -> blocked", fixture("stale", receipt_version=0), True),
+            ("receipt digest mismatch -> blocked",
+             fixture("rdigest", receipt_digest="b" * 64), True),
+        ]
+        for label, probs, should_block in cases:
+            results.append((label, bool(probs) == should_block))
     for name, ok in results:
         print(f"- {'PASS' if ok else 'FAIL'}: {name}")
     passed = sum(1 for _, ok in results if ok)

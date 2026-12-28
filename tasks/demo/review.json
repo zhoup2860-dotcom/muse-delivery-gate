@@ -1,11 +1,18 @@
 {
   "task_id": "demo",
+  "frozen_version": 1,
+  "manifest_sha256": "294262224afe89533454b578fa0b9bacf5a5520ebb42a6f5ff35cfc5f29b100b",
   "verdict": "pass",
   "items": [
     {
-      "item": "demo item",
+      "item": "A",
       "verdict": "pass",
-      "evidence": "sha256 bound in CI"
+      "evidence": "demo"
+    },
+    {
+      "item": "B",
+      "verdict": "pass",
+      "evidence": "demo"
     }
   ],
   "deliverable_sha256": {
