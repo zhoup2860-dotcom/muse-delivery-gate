@@ -1,0 +1,11 @@
+{
+  "task_id": "chinese-full",
+  "deliverables": [
+    {
+      "name": "pokemon-battle-chinese.gba",
+      "sha256": "223699397d89f122536658806fa0339b6bc7aef2543c31a13a27aac08be8f3f3",
+      "note": "ROM binary not in this repo; hash anchor only"
+    }
+  ],
+  "commit": "e810d2c52e6521ca2a79965643eda863e429a015"
+}

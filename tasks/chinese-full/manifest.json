@@ -1,0 +1,8 @@
+{
+  "task_id": "chinese-full",
+  "deliverables": [
+    "tasks/chinese-full/deliverables.json"
+  ],
+  "review_file": "tasks/chinese-full/review.json",
+  "ledger_receipt_file": "tasks/chinese-full/receipt.json"
+}
