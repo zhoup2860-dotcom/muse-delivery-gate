@@ -48,10 +48,14 @@ def manifest_digest(actual):
 
 def load_json(p, label, problems):
     try:
-        return json.loads(Path(p).read_text())
+        data = json.loads(Path(p).read_text())
     except Exception as e:
         problems.append(f"{label} unreadable: {e}")
         return None
+    if not isinstance(data, dict):
+        problems.append(f"{label} is not a JSON object (空证明/类型错误，拒绝)")
+        return None
+    return data
 
 def check(manifest_path):
     problems, notes = [], []
@@ -151,7 +155,7 @@ def check(manifest_path):
     return problems, notes
 
 def self_test():
-    """11 cases from the 2026-12-28 independent review: 1 release, 10 block."""
+    """14 cases: 1 release, 13 block (incl. top-level JSON null x3, 2026-12-28)."""
     results = []
     with tempfile.TemporaryDirectory() as td:
         td = Path(td)
@@ -184,6 +188,13 @@ def self_test():
             if tamper:
                 art.write_bytes(b"ROMv1")
             return probs
+        def check_null(td, which):
+            fixture("nullbase")
+            if which == "manifest":
+                p = td / "nullman.json"; p.write_text("null"); return check(p)[0]
+            target = td / ("review.json" if which == "review" else "receipt.json")
+            orig = target.read_text(); target.write_text("null")
+            probs = check(td / "nullbase.json")[0]; target.write_text(orig); return probs
         P = lambda i: {"item": i, "verdict": "pass", "evidence": "ok"}
         cases = [
             ("complete proofs -> release", fixture("ok"), False),
@@ -200,6 +211,9 @@ def self_test():
             ("stale receipt version -> blocked", fixture("stale", receipt_version=0), True),
             ("receipt digest mismatch -> blocked",
              fixture("rdigest", receipt_digest="b" * 64), True),
+            ("manifest null -> blocked", check_null(td, "manifest"), True),
+            ("review null -> blocked", check_null(td, "review"), True),
+            ("receipt null -> blocked", check_null(td, "receipt"), True),
         ]
         for label, probs, should_block in cases:
             results.append((label, bool(probs) == should_block))
