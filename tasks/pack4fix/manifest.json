@@ -1,0 +1,8 @@
+{
+  "task_id": "pack4fix",
+  "deliverables": [
+    "tasks/pack4fix/deliverables.json"
+  ],
+  "review_file": "tasks/pack4fix/review.json",
+  "ledger_receipt_file": "tasks/pack4fix/receipt.json"
+}

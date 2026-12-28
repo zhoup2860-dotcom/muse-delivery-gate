@@ -1,0 +1,65 @@
+{
+  "task_id": "pack4fix",
+  "verdict": "conditional_pass",
+  "items": [
+    {
+      "item": "非法特性池整改（288只战术/名人特性合法性）",
+      "verdict": "pass",
+      "evidence": "redacted; full evidence held locally, hash-bound"
+    },
+    {
+      "item": "阶段6战败结算屏触发（Score/Best、安全返回、回血）",
+      "verdict": "pass",
+      "evidence": "redacted; full evidence held locally, hash-bound"
+    },
+    {
+      "item": "首脑强化重打（胜利写标记+强化数值对照）",
+      "verdict": "pass",
+      "evidence": "redacted; full evidence held locally, hash-bound"
+    },
+    {
+      "item": "宫殿逆对战（开关、玩家招式菜单、一回合、对手行动）",
+      "verdict": "pass",
+      "evidence": "redacted; full evidence held locally, hash-bound"
+    },
+    {
+      "item": "逆宫殿阵营隔离（玩家0PP/placeholder/低HP风味）",
+      "verdict": "pass",
+      "evidence": "redacted; full evidence held locally, hash-bound"
+    },
+    {
+      "item": "最佳连胜持久化（跨局/存档读档）",
+      "verdict": "pass",
+      "evidence": "redacted; full evidence held locally, hash-bound"
+    },
+    {
+      "item": "连胜里程碑（每5层BP+金钱、奖励屏）",
+      "verdict": "unverified",
+      "evidence": "redacted; full evidence held locally, hash-bound"
+    },
+    {
+      "item": "其余11位名人强化重打实机",
+      "verdict": "unverified",
+      "evidence": "redacted; full evidence held locally, hash-bound"
+    },
+    {
+      "item": "placeholder招/低HP宫殿风味文本玩家隔离运行时",
+      "verdict": "unverified",
+      "evidence": "redacted; full evidence held locally, hash-bound"
+    },
+    {
+      "item": "poke辅助披露属实性（无结果变量冒充）",
+      "verdict": "pass",
+      "evidence": "redacted; full evidence held locally, hash-bound"
+    },
+    {
+      "item": "交付物哈希绑定与源码对应",
+      "verdict": "pass",
+      "evidence": "redacted; full evidence held locally, hash-bound"
+    }
+  ],
+  "deliverable_sha256": {
+    "tasks/pack4fix/deliverables.json": "63d6935d667a9df8a7e713bf0d38594a9559e3346a42410438f9c43e0f420ee9"
+  },
+  "rom_sha256": "0ddce4d59973d644143b5d63d3bb845e5888de402e564dbb320e8cbc07e7fbcf"
+}
