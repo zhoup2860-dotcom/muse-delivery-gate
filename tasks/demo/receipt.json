@@ -1,6 +1,7 @@
 {
   "task_id": "demo",
-  "ledger_entry_hash": "0000000000000000000000000000000000000000000000000000000000000000",
-  "registered_at": "2026-12-27T04:10:00+08:00",
-  "note": "demo placeholder hash; real tasks anchor the third-party receipt hash only, never ledger content"
+  "frozen_version": 1,
+  "manifest_sha256": "294262224afe89533454b578fa0b9bacf5a5520ebb42a6f5ff35cfc5f29b100b",
+  "ledger_entry_hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "registered_at": "2026-12-28T12:00:00+08:00"
 }

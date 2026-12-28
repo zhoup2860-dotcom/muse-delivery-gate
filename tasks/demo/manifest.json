@@ -1,5 +1,10 @@
 {
   "task_id": "demo",
+  "frozen_version": 1,
+  "required_items": [
+    "A",
+    "B"
+  ],
   "deliverables": [
     "tasks/demo/deliverable.txt"
   ],
