@@ -1,0 +1,10 @@
+{
+  "task_id": "doubles",
+  "deliverables": [
+    {
+      "name": "pokemon-battle-doubles.gba",
+      "sha256": "e03225dcd2c0ab33ae3754118c0bd2bbd099435fe2f307fb5e88a5fb7e971679",
+      "note": "ROM binary not in this repo; hash anchor only"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "task_id": "doubles",
+  "deliverables": [
+    "tasks/doubles/deliverables.json"
+  ],
+  "review_file": "tasks/doubles/review.json",
+  "ledger_receipt_file": "tasks/doubles/receipt.json"
+}
