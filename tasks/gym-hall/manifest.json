@@ -1,0 +1,8 @@
+{
+  "task_id": "gym-hall",
+  "deliverables": [
+    "tasks/gym-hall/deliverables.json"
+  ],
+  "review_file": "tasks/gym-hall/review.json",
+  "ledger_receipt_file": "tasks/gym-hall/receipt.json"
+}

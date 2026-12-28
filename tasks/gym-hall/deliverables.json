@@ -1,0 +1,10 @@
+{
+  "task_id": "gym-hall",
+  "deliverables": [
+    {
+      "name": "pokemon-battle-gym.gba",
+      "sha256": "91f08c9579ab72ec8194793d2f1b68ef6a30d985463d49e3d2dea46876a1e98d",
+      "note": "ROM binary not in this repo; hash anchor only"
+    }
+  ]
+}

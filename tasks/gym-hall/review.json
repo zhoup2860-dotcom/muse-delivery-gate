@@ -1,0 +1,41 @@
+{
+  "task_id": "gym-hall",
+  "verdict": "conditional_pass",
+  "items": [
+    {
+      "item": "1. 道馆主大厅：新地图BattleFrontier_GymHall复用名人堂布局、开拓区东侧向导NPC入口、大厅可走出回东侧；16位道馆主NPC覆盖关都/城都/丰缘/神奥各4位，中文战前介绍+是否挑战、战后胜/负台词，选是开战（6只100级主题队，单/双打与逆宫殿开关生效），战后全队恢复",
+      "verdict": "pass",
+      "evidence": "redacted; full evidence held locally, hash-bound"
+    },
+    {
+      "item": "2. 组队菜单「道馆」入口：16人列表显示地区/属性/已胜标记，选人看台词再开战，与NPC同一队伍数据；胜利记位图与总胜场，重打不重复计数",
+      "verdict": "pass",
+      "evidence": "redacted; full evidence held locally, hash-bound"
+    },
+    {
+      "item": "3. 名人胜场解锁：第i位需道馆胜场>=i（竹兰0场、妮莫11场），列表显示未解锁需胜场N，未解锁选人被拒（提示框不开战不进台词页）；已击败名人永远开放，旧存档新变量0时至少竹兰可打，存档结构不变只用未用var槽",
+      "verdict": "pass",
+      "evidence": "redacted; full evidence held locally, hash-bound"
+    },
+    {
+      "item": "4. 每日劲敌：菜单入口，对手按RTC天数轮换7位（青绿/小银/小遥/真司/切莲/格拉吉欧/赫普，天数mod7，同日不变次日换人）；当日首胜BP+20金钱10000，重复可打不给奖提示已领，战败不给奖不占名额可再战；以gLocalTime.days为准，领奖天数比对自动刷新不依赖每日清旗",
+      "verdict": "pass",
+      "evidence": "redacted; full evidence held locally, hash-bound"
+    },
+    {
+      "item": "5. 负路径/兼容：未解锁拒绝不进战斗、每日重复领奖拒绝、改天数轮换可再领奖、战败（道馆/名人/每日）不计数不给奖全队恢复、旧存档Continue队伍完好新功能可进；ROM报占用与sha256，git提交写清改动验证，截图亲核五类至少各一，poke披露",
+      "verdict": "pass",
+      "evidence": "redacted; full evidence held locally, hash-bound"
+    },
+    {
+      "item": "6. 未验证项如实标注（无专属立绘/OW/BGM、双打道馆/每日不逐人截图、不宣称正式交付）+交付门（纠察判定+台账回执+delivery_gate+GitHub CI）",
+      "verdict": "unverified",
+      "evidence": "redacted; full evidence held locally, hash-bound"
+    }
+  ],
+  "deliverable_sha256": {
+    "tasks/gym-hall/deliverables.json": "00eaeea916d316d4c1f70a70b58cbfa8f016e6c5b47e6da4972732e6dae30466"
+  },
+  "rom_sha256": "91f08c9579ab72ec8194793d2f1b68ef6a30d985463d49e3d2dea46876a1e98d",
+  "source_verdict_sha256": "aa6558c1d5deac573b7a942de0b041acea3e253d3c4f71cc5d6196a39e626df7"
+}
