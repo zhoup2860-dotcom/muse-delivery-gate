@@ -1,0 +1,10 @@
+{
+  "task_id": "chinese-rest",
+  "deliverables": [
+    {
+      "name": "pokemon-battle-chinese-rest.gba",
+      "sha256": "7b1499461cef2d1a2be0453a4683b511c75df3e786a41c33c2802fce39cbd48a",
+      "note": "ROM binary not in this repo; hash anchor only"
+    }
+  ]
+}
