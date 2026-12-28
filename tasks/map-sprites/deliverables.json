@@ -1,0 +1,10 @@
+{
+  "task_id": "map-sprites",
+  "deliverables": [
+    {
+      "name": "pokemon-battle-map-sprites.gba",
+      "sha256": "016fd44144d2f3dbd40b13de7f2f9dbe6d61fb89f3144bff73ea4f67bbb18e4f",
+      "note": "ROM binary not in this repo; hash anchor only"
+    }
+  ]
+}

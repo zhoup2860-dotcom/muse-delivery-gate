@@ -1,0 +1,41 @@
+{
+  "task_id": "map-sprites",
+  "verdict": "pass",
+  "items": [
+    {
+      "item": "1. 16新OW入graphics/object_events/pics/people,索引PNG≤16色48x32三帧;常量/pic table/graphics info/调色板齐全,编号不冲突存档兼容只追加",
+      "verdict": "pass",
+      "evidence": "redacted; full evidence held locally, hash-bound"
+    },
+    {
+      "item": "2. 28人32处map.json graphics_id全专属无通用占位(向导除外);events.inc同步",
+      "verdict": "pass",
+      "evidence": "redacted; full evidence held locally, hash-bound"
+    },
+    {
+      "item": "3. 预览图16新绘正/背/侧放大拼图落盘,逐人可辨标志发型配色与参考一致;非立绘缩小非通用换色",
+      "verdict": "pass",
+      "evidence": "redacted; full evidence held locally, hash-bound"
+    },
+    {
+      "item": "4. 编译ROM成功报占用sha256;git提交写清改动/验证/素材来源署名",
+      "verdict": "pass",
+      "evidence": "redacted; full evidence held locally, hash-bound"
+    },
+    {
+      "item": "5. 实机截图亲核四景正面帧正确无花屏错位串色;新绘NPC对话触发台词退出不卡;旧存档Continue队伍完好;poke披露",
+      "verdict": "pass",
+      "evidence": "redacted; full evidence held locally, hash-bound"
+    },
+    {
+      "item": "6. 纠察判定→台账回执→delivery_gate RELEASE→GitHub CI绿附链接才算交付",
+      "verdict": "unverified",
+      "evidence": "redacted; full evidence held locally, hash-bound"
+    }
+  ],
+  "deliverable_sha256": {
+    "tasks/map-sprites/deliverables.json": "8ae1cd80bfb6d88563d27ac8be301a604c10e23d7194cc267372afed0b6f1b52"
+  },
+  "rom_sha256": "016fd44144d2f3dbd40b13de7f2f9dbe6d61fb89f3144bff73ea4f67bbb18e4f",
+  "source_verdict_sha256": "8787e6b1ab9a5cd18b4b77f299783713a40e1f906503afe0d42419c0f4f8cc1c"
+}
