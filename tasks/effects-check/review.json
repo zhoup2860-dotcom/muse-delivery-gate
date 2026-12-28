@@ -1,0 +1,50 @@
+{
+  "task_id": "effects-check",
+  "verdict": "conditional_pass",
+  "items": [
+    {
+      "item": "1. 清单逐项列出名称(中文)/来源批次/预期效果/验证方式/结果",
+      "verdict": "pass",
+      "evidence": "redacted; full evidence held locally, hash-bound"
+    },
+    {
+      "item": "2. 特性:每个新赋予至少引擎实现引用审计;机制类代表实机或引擎测试真触发",
+      "verdict": "unverified",
+      "evidence": "redacted; full evidence held locally, hash-bound"
+    },
+    {
+      "item": "3. 技能:每个新补有招式数据与效果实现审计;代表性实机真触发(含负路径/对照)",
+      "verdict": "unverified",
+      "evidence": "redacted; full evidence held locally, hash-bound"
+    },
+    {
+      "item": "4. 道具:Mega石可获得/可持有/触发进化实机核;商店售卖与价格审计",
+      "verdict": "unverified",
+      "evidence": "redacted; full evidence held locally, hash-bound"
+    },
+    {
+      "item": "5. 坏的必须修复复测;修不了如实标注未验证,不删功能冒充通过",
+      "verdict": "pass",
+      "evidence": "redacted; full evidence held locally, hash-bound"
+    },
+    {
+      "item": "6. 编译ROM成功,记录占用与sha256,git提交",
+      "verdict": "pass",
+      "evidence": "redacted; full evidence held locally, hash-bound"
+    },
+    {
+      "item": "7. 报告落盘逐项结果表;未验证项如实标注",
+      "verdict": "pass",
+      "evidence": "redacted; full evidence held locally, hash-bound"
+    },
+    {
+      "item": "8. 交付门:独立纠察判定+台账回执+delivery_gate RELEASE+GitHub CI绿附链接;ROM不入仓不发下载链接",
+      "verdict": "unverified",
+      "evidence": "redacted; full evidence held locally, hash-bound"
+    }
+  ],
+  "deliverable_sha256": {
+    "tasks/effects-check/deliverables.json": "efb72cf94ab0c99391837e432c47bdfcfda2524b50feaddddf244754a04e5875"
+  },
+  "rom_sha256": "a72b206acb4ece1a4881ab5023f27ae49aa02760179fdfe1f7ee22004ea00161"
+}
