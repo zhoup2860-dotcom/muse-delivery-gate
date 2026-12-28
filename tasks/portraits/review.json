@@ -1,0 +1,41 @@
+{
+  "task_id": "portraits",
+  "verdict": "pass",
+  "items": [
+    {
+      "item": "1. 8槽位PNG替换为加工图(妮莫朱版),64x64索引≤16色索引0透明,其他立绘未动",
+      "verdict": "pass",
+      "evidence": "redacted; full evidence held locally, hash-bound"
+    },
+    {
+      "item": "2. 大吾/小悠调色板拆分,背面保留旧调色板不串色",
+      "verdict": "pass",
+      "evidence": "redacted; full evidence held locally, hash-bound"
+    },
+    {
+      "item": "3. 署名进CREDITS逐人作者/来源/加工/未获许可披露",
+      "verdict": "pass",
+      "evidence": "redacted; full evidence held locally, hash-bound"
+    },
+    {
+      "item": "4. 编译ROM报占用sha256;git提交写清改动/验证/署名/待定披露",
+      "verdict": "pass",
+      "evidence": "redacted; full evidence held locally, hash-bound"
+    },
+    {
+      "item": "5. 实机截图名人战/VS亲核无花屏串色;旧存档Continue完好;poke披露",
+      "verdict": "pass",
+      "evidence": "redacted; full evidence held locally, hash-bound"
+    },
+    {
+      "item": "6. 纠察判定→台账回执→delivery_gate RELEASE→GitHub CI绿附链接才算交付",
+      "verdict": "unverified",
+      "evidence": "redacted; full evidence held locally, hash-bound"
+    }
+  ],
+  "deliverable_sha256": {
+    "tasks/portraits/deliverables.json": "13be81d3d71b45a78d4196de4cdcefe41839190bc3109d15ddf51229841ec4bb"
+  },
+  "rom_sha256": "3b226becc0d36926f136405281bd49e333327a580a572239ada89561efbb3191",
+  "source_verdict_sha256": "a22a42cd36da18fef467db8d48833126f7098c0e0463ae98e5a17b864e666e08"
+}
